@@ -3,7 +3,11 @@
     "domainType": "Section",
     "axes": {
         "z": {
-            "values": [10.0, 20.0, 50.0]
+            "values": [
+                10.0,
+                20.0,
+                50.0
+            ]
         },
         "composite": {
             "dataType": "tuple",
