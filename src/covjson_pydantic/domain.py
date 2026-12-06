@@ -198,5 +198,4 @@ class Domain(CovJsonBaseModel, extra="allow"):
                 domain_type, axes, required_axes={"z"}, allowed_axes={"composite"}, single_value_axes=set()
             )
 
-
         return self
