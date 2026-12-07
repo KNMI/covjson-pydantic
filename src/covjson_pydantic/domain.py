@@ -195,7 +195,7 @@ class Domain(CovJsonBaseModel, extra="allow"):
 
         if domain_type == DomainType.section:
             Domain.check_axis(
-                domain_type, axes, required_axes={"z"}, allowed_axes={"composite"}, single_value_axes=set()
+                domain_type, axes, required_axes={"z", "composite"}, allowed_axes=set(), single_value_axes=set()
             )
 
         return self
