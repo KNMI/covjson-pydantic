@@ -57,6 +57,8 @@ happy_cases = [
     ("parameters.json", Parameters),
     ("spec-parametergroup.json", ParameterGroup),
     ("spec-reference-system-identifierrs.json", ReferenceSystem),
+    ("spec-section-coverage.json", Coverage),
+    ("spec-domain-section.json", Domain),
 ]
 
 
