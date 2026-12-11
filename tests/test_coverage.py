@@ -45,6 +45,9 @@ happy_cases = [
     ("spec-domain-polygon-series.json", Domain),
     ("spec-domain-polygon.json", Domain),
     ("spec-domain-polygon-no-t.json", Domain),
+    ("spec-domain-multipolygon-series.json", Domain),
+    ("spec-domain-multipolygon.json", Domain),
+    ("spec-domain-multipolygon-no-t.json", Domain),
     ("ndarray-float.json", NdArrayFloat),
     ("ndarray-string.json", NdArrayStr),
     ("ndarray-integer.json", NdArrayInt),
@@ -90,6 +93,20 @@ error_cases = [
         + "of a 'Polygon' domain must contain a single value.",
     ),
     ("polygon-domain-no-composite.json", Domain, r"A 'Polygon' must have a 'composite'-axis."),
+    ("multipolygon-series-domain-no-t.json", Domain, r"A 'MultiPolygonSeries' must have a 't'-axis."),
+    (
+        "multipolygon-series-domain-more-z.json",
+        Domain,
+        r"If provided, the 'values' field of the ValuesAxis 'z'-axis "
+        + "of a 'MultiPolygonSeries' domain must contain a single value.",
+    ),
+    (
+        "multipolygon-domain-too-many-t.json",
+        Domain,
+        r"If provided, the 'values' field of the ValuesAxis 't'-axis "
+        + "of a 'MultiPolygon' domain must contain a single value.",
+    ),
+    ("multipolygon-domain-no-composite.json", Domain, r"A 'MultiPolygon' must have a 'composite'-axis."),
     ("mixed-type-axes.json", Axes, r"Input should be a valid number"),
     ("mixed-type-axes-2.json", Axes, r"Input should be a valid string"),
     ("mixed-type-ndarray-1.json", NdArrayFloat, r"Input should be a valid number"),

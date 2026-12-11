@@ -1,0 +1,11 @@
+{
+    "type": "Domain",
+    "domainType": "MultiPolygon",
+    "axes": {
+        "t": {
+            "values": [
+                "2026-12-01T00:00:00Z"
+            ]
+        }
+    }
+}
