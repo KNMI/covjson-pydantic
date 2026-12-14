@@ -144,7 +144,6 @@ This library is used to build an OGC Environmental Data Retrieval (EDR) API, ser
 
 Help is wanted in the following areas to fully implement the CovJSON spec:
 
-* The `MultiPolygon` and `MultiPolygonSeries` domain types are not supported.
 * Not all requirements in the spec relating different fields are implemented.
 
 ## License
