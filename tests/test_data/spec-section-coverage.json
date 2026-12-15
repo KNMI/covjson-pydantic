@@ -102,7 +102,8 @@
             "type": "NdArray",
             "dataType": "float",
             "axisNames": [
-                "z", "composite"
+                "z",
+                "composite"
             ],
             "shape": [
                 3,
