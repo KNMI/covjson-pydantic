@@ -102,15 +102,18 @@
             "type": "NdArray",
             "dataType": "float",
             "axisNames": [
-                "composite"
+                "z", "composite"
             ],
             "shape": [
-                3
+                3, 2
             ],
             "values": [
                 10.1,
                 11.3,
-                12.4
+                12.4,
+                12.1,
+                13.3,
+                14.4
             ]
         }
     }
