@@ -105,7 +105,8 @@
                 "z", "composite"
             ],
             "shape": [
-                3, 2
+                3,
+                2
             ],
             "values": [
                 10.1,
