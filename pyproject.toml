@@ -23,7 +23,7 @@ classifiers = [
     "Typing :: Typed",
 ]
 version = "0.8.0"
-dependencies = ["pydantic>=2.6,<3"]
+dependencies = ["pydantic>=2.5,<3"]
 
 [project.optional-dependencies]
 test = ["pytest", "pytest-cov"]

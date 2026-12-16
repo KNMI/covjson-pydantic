@@ -31,7 +31,7 @@ NdArrayTypes = Annotated[Union[NdArrayFloat, NdArrayInt, NdArrayStr], Field(disc
 # - left_to_right: in the default "smart" mode, pydantic validates the matching NdArray more than once, which
 #   doubles the time to parse large arrays. The branches don't overlap ('type' differs), so order is safe.
 # - SerializeAsAny: serialise each range with its own type's serialiser. The union serialiser first checks
-#   which branch matches, which takes an extra pass over all values (~50% slower). On pydantic < 2.6 SerializeAsAny
+#   which branch matches, which takes an extra pass over all values (~50% slower). On pydantic < 2.5 SerializeAsAny
 #   is slower instead, hence the minimum pydantic version.
 RangeTypes = SerializeAsAny[Annotated[Union[NdArrayTypes, TiledNdArray, AnyUrl], Field(union_mode="left_to_right")]]
 
