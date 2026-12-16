@@ -56,6 +56,7 @@ class DomainType(str, Enum):
     trajectory = "Trajectory"
     polygon_series = "PolygonSeries"
     polygon = "Polygon"
+    section = "Section"
 
 
 class Axes(CovJsonBaseModel):
@@ -190,6 +191,11 @@ class Domain(CovJsonBaseModel, extra="allow"):
         if domain_type == DomainType.trajectory:
             Domain.check_axis(
                 domain_type, axes, required_axes={"composite"}, allowed_axes={"z"}, single_value_axes={"z"}
+            )
+
+        if domain_type == DomainType.section:
+            Domain.check_axis(
+                domain_type, axes, required_axes={"z", "composite"}, allowed_axes=set(), single_value_axes=set()
             )
 
         return self
