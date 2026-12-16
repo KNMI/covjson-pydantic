@@ -33,6 +33,10 @@ Or you can install directly from source:
 pip install git+https://github.com/KNMI/covjson-pydantic.git
 ```
 
+### Performance
+
+This package works with `pydantic>=2.5`, but newer versions of pydantic are faster. If you handle large documents (for example big grids), use a recent pydantic, preferably 2.12 or later, for the best parsing and serialising speed.
+
 ## Usage
 
 ```python
