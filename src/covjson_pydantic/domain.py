@@ -57,6 +57,8 @@ class DomainType(str, Enum):
     polygon_series = "PolygonSeries"
     polygon = "Polygon"
     section = "Section"
+    multi_polygon_series = "MultiPolygonSeries"
+    multi_polygon = "MultiPolygon"
 
 
 class Axes(CovJsonBaseModel):
@@ -167,6 +169,24 @@ class Domain(CovJsonBaseModel, extra="allow"):
                 required_axes={"composite"},
                 allowed_axes={"z", "t"},
                 single_value_axes={"z", "composite", "t"},
+            )
+
+        if domain_type == DomainType.multi_polygon_series:
+            Domain.check_axis(
+                domain_type,
+                axes,
+                required_axes={"composite", "t"},
+                allowed_axes={"z"},
+                single_value_axes={"z"},
+            )
+
+        if domain_type == DomainType.multi_polygon:
+            Domain.check_axis(
+                domain_type,
+                axes,
+                required_axes={"composite"},
+                allowed_axes={"z", "t"},
+                single_value_axes={"z", "t"},
             )
 
         if domain_type == DomainType.point:
